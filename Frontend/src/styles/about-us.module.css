@@ -1,0 +1,17 @@
+.home {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 600;
+  margin: 50px 0;
+
+}
+
+.home p{
+    margin: 50px 0;
+}

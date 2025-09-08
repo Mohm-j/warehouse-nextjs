@@ -1,0 +1,156 @@
+.adminDash {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.searchBox {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 20px;
+  background-color: #fff;
+  gap: 10px;
+  padding: 10px;
+  margin-top: 30px;
+  border: 2px solid #e4e4e4;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-inline-start: 20px;
+}
+
+.search input {
+  border: none;
+  outline: none;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-inline-start: 2px solid #e4e4e4;
+}
+
+.userInfo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.userInfoText {
+  display: flex;
+  flex-direction: column;
+}
+
+.userInfoText p:first-child {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.userInfoText p:last-child {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.titles {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 50px;
+  margin-inline: 25px;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.title p {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.addBtn {
+  margin: 20px 0;
+  background: #55a3f0;
+  border: none;
+  color: #fff;
+  padding: 12px 14px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.addBtn:hover {
+  background-color: #2e7ac7;
+}
+
+.tableContainer {
+  margin-top: 50px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 100px;
+}
+
+.pagination button {
+  border: 1px solid #3498db;
+  background: #fff;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+}
+
+.pagination button.active {
+  background: #3498db;
+  color: #fff;
+}
+
+@media (max-width: 560px) {
+  .searchBox {
+    width: 90%;
+    margin: auto;
+    padding: 0;
+    margin-top: 50px;
+    gap: 0;
+  }
+
+  .search input {
+    font-size: 13px;
+  }
+
+  .userInfo img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .userInfoText p:first-child {
+    font-size: 12px;
+  }
+
+  .userInfoText p:last-child {
+    font-size: 8px;
+  }
+
+  .titles {
+    margin-inline: 30px;
+  }
+}
+
+@media (max-width: 460px) {
+  .title p {
+    font-size: 16px;
+  }
+}

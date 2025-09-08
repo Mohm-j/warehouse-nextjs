@@ -1,0 +1,50 @@
+[
+  {
+    "id": "2f7b6c2b-d258-40de-87cc-6b7990d1bc22",
+    "name": "test1",
+    "price": 10000,
+    "quantity": 100
+  },
+  {
+    "id": "9582faf4-bbf6-44a6-94af-ffa29b2e7eb9",
+    "name": "test2",
+    "price": 20000,
+    "quantity": 200
+  },
+  {
+    "id": "a3a319a1-f83b-45b0-8889-13f76dc7c65a",
+    "name": "test3",
+    "price": 30000,
+    "quantity": 30
+  },
+  {
+    "id": "df9f0b28-eca8-43ab-9570-5c940cfeb0e5",
+    "name": "test4",
+    "price": 40000,
+    "quantity": 400
+  },
+  {
+    "id": "5c850a02-0aa5-48be-bc80-c8c45082866f",
+    "name": "test5",
+    "price": 50,
+    "quantity": 5
+  },
+  {
+    "id": "5386e309-2eae-4774-99b9-4c0057209358",
+    "name": "test6",
+    "price": 600000,
+    "quantity": 600
+  },
+  {
+    "id": "0ceeb9ee-5dae-495c-8c53-9fc7fa7c86b6",
+    "name": "test7",
+    "price": 70,
+    "quantity": 7
+  },
+  {
+    "id": "2851a7c5-f11c-4700-8958-b7605d31c57e",
+    "name": "test8",
+    "price": 8880000,
+    "quantity": 888
+  }
+]

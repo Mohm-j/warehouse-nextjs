@@ -1,0 +1,147 @@
+.container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f7f8f8;
+  margin-top: 20px;
+}
+
+.navMiddle ul {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+.navMiddle li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.navMiddle li a:hover {
+  color: #0070f3;
+}
+
+.navLeft {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navLeft img {
+  margin-left: 15px;
+  width: 40px;
+}
+
+.navLeft p {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 1.1px;
+  transform: translateY(3px);
+}
+
+.navLeft span {
+  color: #55a3f0;
+}
+
+.navRight {
+  display: flex;
+  gap: 30px;
+}
+
+.navRight .logout {
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+}
+
+.navRight .logout button {
+  width: fit-content;
+  padding: 8px 30px;
+  color: #fff;
+  border: 1px solid #ccc;
+  background-color: red;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.optionBox {
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.optionBox select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 8px 36px 8px 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  outline: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg width='12' height='8' viewBox='0 0 12 8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1.41 0L6 4.58 10.59 0 12 1.41l-6 6-6-6z' fill='%23666'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px 8px;
+}
+
+.optionBox select:hover {
+  border-color: #888;
+}
+
+.optionBox select:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: #f7f8f8;
+}
+
+.footer p {
+  font-size: 15px;
+  letter-spacing: 1.1px;
+  color: #55a3f0;
+}
+
+.mainContent {
+  flex: 1;
+}
+
+@media (max-width: 850px) {
+  .navMiddle {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .navbar {
+    justify-content: space-around;
+  }
+  .navLeft p {
+    display: none;
+  }
+  .navRight .logout button {
+    padding: 8px 13px;
+  }
+}

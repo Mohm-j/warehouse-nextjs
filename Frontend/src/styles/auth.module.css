@@ -1,0 +1,85 @@
+.login {
+  height: 100vh;
+  padding: 20px 8%;
+  margin-top: 50px;
+}
+
+.loginForm {
+  width: 100%;
+  max-width: 450px;
+  background: #fff;
+  padding: 60px;
+  border-radius: 40px;
+  margin: auto;
+  border: 2px solid #e4e4e4;
+}
+
+.loginTitle {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.loginForm h1 {
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+.loginForm input {
+  width: 100%;
+  height: 53px;
+  background-color: #f2f2f2;
+  margin: 12px 0;
+  border: none;
+  outline: none;
+  padding: 16px 20px;
+  font-style: 16px;
+  font-weight: 500;
+  border-radius: 15px;
+}
+
+.loginForm button {
+  width: 100%;
+  height: 53px;
+  border: none;
+  outline: none;
+  margin-top: 20px;
+  background-color: #55a3f0;
+  color: #fff;
+  border-radius: 15px;
+  font-weight: 500;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.loginForm button:hover {
+  background-color: #2e7ac7;
+}
+
+.formSwitch {
+  margin-top: 30px;
+  color: #3a8bed;
+}
+
+.formSwitch p {
+  margin-left: 6px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.formSwitch p:hover {
+  text-decoration: underline;
+}
+
+.error {
+  color: #d32f2f;
+  font-size: 12px;
+  margin-top: 4px;
+  margin-bottom: 8px;
+  font-weight: 500;
+  line-height: 1.3;
+}
